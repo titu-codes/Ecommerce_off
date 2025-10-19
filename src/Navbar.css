@@ -1,0 +1,34 @@
+.navbar{
+    width: auto;
+    display: flex;
+    align-items: left;
+    background: white;
+    padding-left: 0%;
+    padding: 20px;
+     
+}
+
+ul{
+    
+    flex: 1; 
+    list-style: none;
+    text-align: left;
+    
+}
+ul li{
+    display: inline-block;
+    margin:5px 15px;
+    font-size: 16px;
+    cursor: pointer;
+   }
+
+.icon{
+    width: auto;
+    height: 30px;
+    display: flex;
+    gap: 30px;
+}
+
+.icon img{
+    cursor: pointer;
+}

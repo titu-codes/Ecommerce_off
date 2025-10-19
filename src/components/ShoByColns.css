@@ -1,0 +1,8 @@
+.shopcln{
+    color: black;
+    font-size: 2rem;
+    display: flex;
+    /* padding: 4rem 33%; */
+    justify-content: center;
+    margin-top: 2rem;
+}

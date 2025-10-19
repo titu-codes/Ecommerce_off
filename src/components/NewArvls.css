@@ -1,0 +1,52 @@
+.arrive{
+    color: black;
+    font-size: 2rem;
+    display: flex;
+    /* padding: 4rem 33%; */
+    justify-content: center;
+    margin-top: 15rem;
+    
+    
+}
+
+.product_box{
+    margin-left: 5rem;
+    margin-top: 3rem;
+    width: 18rem;
+    overflow:hidden ;
+    max-height: 22rem;
+    padding: 10px;
+    background-color: white;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+
+.product_box img{
+    margin-left: 0.6rem;
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+}
+.desc{
+    margin-top: 10px;
+}
+.price{
+    /* margin: 9px 0px; */
+    text-align: center;
+    font-size: 20px;
+    color: black;
+    font-weight: bold
+}
+span{
+    text-decoration: line-through;
+    font-weight: normal;
+    margin: 10px;
+    color: #8a8585;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+.para{
+    width: auto;
+    text-align: center;
+    font-size: 17px;
+    margin-bottom: 10px;
+}
